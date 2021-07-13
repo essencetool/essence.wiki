@@ -4,11 +4,11 @@
 Essence Project provides a tool for easing the evaluation of transversal skills such as critical thinking, creativity and initiative. In addition, this tool helps the student in acquiring/evaluating the entrepreneurial competences.
 
 You can download a description and a tutorial with images in PDF from:
-https://essencetool.github.io/essence/doc/tutorial.pdf
+https://pln.inf.um.es/essence/doc/tutorial.pdf
 
 There are two ways to use the app: as web-app (recommended) or as a desktop application
 
-- To use the web-app you can visit the following URL: https://essencetool.github.io/essence/. The first time the web-app is open, the browser will suggest you to add it to your home screen.
+- To use the web-app you can visit the following URL: https://pln.inf.um.es/essence. The first time the web-app is open, the browser will suggest you to add it to your home screen.
 - Yo use the tool as a desktop application you have two available versions.
     - https://pln.inf.um.es/essence/dist/essence-win.zip
     - https://pln.inf.um.es/essence/dist/essence-linux.zip
@@ -22,7 +22,7 @@ This tool was designed for flexibility:
 - It allows to organise your sessions in groups and subgroups.
 - Advance users can extend the tool to include other rubrics and self-assessments.
 
-Finally, apart from educators, this tool can be used by students for performing an auto-evaluation of their competences. The results are calculated automatically and the same students can download their results. To do it, you only need to share the following URL to your students: https://essencetool.github.io/essence/#assessment
+Finally, apart from educators, this tool can be used by students for performing an auto-evaluation of their competences. The results are calculated automatically and the same students can download their results. To do it, you only need to share the following URL to your students: https://pln.inf.um.es/essence/#assessment
 
 
 ## Internationalization
@@ -31,13 +31,13 @@ If there is no translation available, the tool will be in English.
 
 A list of available languages can be found at: https://github.com/essencetool/essence/tree/master/js/nls
 
-- English: https://essencetool.github.io/essence/#set-locale/en-en
-- Portuguese: https://essencetool.github.io/essence/#set-locale/pt-pt
-- Italian: https://essencetool.github.io/essence/#set-locale/it-it
-- Swedish: https://essencetool.github.io/essence/#set-locale/se-se
-- Finnish: https://essencetool.github.io/#set-locale/fi-fi
-- Polish: https://essencetool.github.io/#set-locale/pl-pl
-- Turkish: https://essencetool.github.io/#set-locale/tr-tr
+- English: https://pln.inf.um.es/essence/#set-locale/en-en
+- Portuguese: https://pln.inf.um.es/essence/#set-locale/pt-pt
+- Italian: https://pln.inf.um.es/essence/#set-locale/it-it
+- Swedish: https://pln.inf.um.es/essence/#set-locale/se-se
+- Finnish: https://pln.inf.um.es/essence/#set-locale/fi-fi
+- Polish: https://pln.inf.um.es/essence/#set-locale/pl-pl
+- Turkish: https://pln.inf.um.es/essence/#set-locale/tr-tr
 
 
 If you need to create a new one, you need to:
@@ -57,7 +57,7 @@ define (['json!nls/assessments.json'], function (root) {
 "description": "<h2>Lavorare sulla tua vision del futuro.</h2> <p>La vision è un processo nel quale le immagini degli obiettivi e dei risultati futuri che si desiderano realizzare agiscono come motivazione per l'azione presente.</p> <p>L'immaginazione è la capacità di produrre e simulare mentalmente nuovi oggetti, persone e idee.</p><p> Pensare strategicamente è un modo di guardare le cose e collegarle tra loro.</p>",
 ```
 Note that some of the values can have placeholders or HTML code, please leave at the same way.
-- You will need to refresh the cache of the browser to get your translated version. You can also force the tool open with the new language by typing in the address bar of your browser: https://essencetool.github.io/#set-locale/fr-fr (replacing ```fr-fr``` for your iso-code)
+- You will need to refresh the cache of the browser to get your translated version. You can also force the tool open with the new language by typing in the address bar of your browser: https://pln.inf.um.es/essence/#set-locale/fr-fr (replacing ```fr-fr``` for your iso-code)
 
 
 ## Sections
