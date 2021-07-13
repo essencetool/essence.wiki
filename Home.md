@@ -291,27 +291,5 @@ This is an example of a rubric:
 
 As you can see, it is possible to modify this values to create a new rubric or modify the existing ones. The score and valoration are configurable. However, there are a few things that are important to remember:
 
-- You will need to remove the data stored in your browser to load the new default data. You can force this by opening this URL in your browser: https://essencetool.github.io/essence/#reset. But remember to make a backup before
+- You will need to remove the data stored in your browser to load the new default data. You can force this by opening this URL in your browser: https://pln.inf.um.es/essence/#reset. But remember to make a backup before
 - In order to work properly, you are encouraged to create the new translations of your rubrics to the different available languages.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
